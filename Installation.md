@@ -4,7 +4,7 @@ You should have your machine updated, and have Python (3.5 +) and pip (8.1+) ins
 # Tested on Ubuntu 14.04, 15.04 and 16.04, Debian 7, Linux Mint 17.2
 
 Cloning the repository:
-$ git clone https://github.com/DialogWizards/Friday.git
+$ git clone https://github.com/Play4NoobWin/YuSrobot.git
 
 ## To install the required libraries, execute: 
 $ python3 run.py --install
